@@ -1,8 +1,7 @@
-import HomePage from "@/pages/HomePage";
-import NotFoundPage from "@/pages/NotFoundPage";
 import { RouteObject } from "react-router-dom";
 
-
+import HomePage from "@/pages/HomePage";
+import NotFoundPage from "@/pages/NotFoundPage";
 
 /**
  * Application Routes Configuration
@@ -19,7 +18,7 @@ export const routes: RouteObject[] = [
     path: "/",
     element: <HomePage />,
   },
- 
+
   {
     path: "*",
     element: <NotFoundPage />,

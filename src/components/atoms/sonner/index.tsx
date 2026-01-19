@@ -1,4 +1,4 @@
-"use client"
+"use client";
 
 import {
   CircleCheck,
@@ -6,15 +6,15 @@ import {
   LoaderCircle,
   OctagonX,
   TriangleAlert,
-} from "lucide-react"
-import { Toaster as Sonner } from "sonner"
+} from "lucide-react";
+import { Toaster as Sonner } from "sonner";
 
-type ToasterProps = React.ComponentProps<typeof Sonner>
+type ToasterProps = React.ComponentProps<typeof Sonner>;
 
 const Toaster = ({ ...props }: ToasterProps) => {
   // You can implement theme detection here if needed
   // For now, using system theme
-  const theme = "system"
+  const theme = "system";
 
   return (
     <Sonner
@@ -40,7 +40,7 @@ const Toaster = ({ ...props }: ToasterProps) => {
       }}
       {...props}
     />
-  )
-}
+  );
+};
 
-export { Toaster }
+export { Toaster };

@@ -20,12 +20,34 @@ export default [
       "*.config.js",
       "*.config.ts",
       "*.config.mjs",
+      // Ignore shadcn/ui components (generated code)
+      "src/components/atoms/**",
+      "src/hooks/use-toast.ts", // shadcn toast hook
     ],
   },
   {
     files: ["**/*.{js,jsx,ts,tsx}"],
     languageOptions: {
       ecmaVersion: 2020,
+      globals: {
+        // Browser globals
+        window: "readonly",
+        document: "readonly",
+        navigator: "readonly",
+        console: "readonly",
+        setTimeout: "readonly",
+        clearTimeout: "readonly",
+        setInterval: "readonly",
+        clearInterval: "readonly",
+        FormData: "readonly",
+        fetch: "readonly",
+        XMLHttpRequest: "readonly",
+        localStorage: "readonly",
+        sessionStorage: "readonly",
+        // React globals
+        React: "readonly",
+        JSX: "readonly",
+      },
       parser: tsParser,
       parserOptions: {
         ecmaVersion: "latest",
